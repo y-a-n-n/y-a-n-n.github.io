@@ -5,11 +5,15 @@ title: Misc
 
 <main class="page">
   <h1>Misc</h1>
-  <ul>
-    {% assign items = site.misc | sort: "title" %}
+
+  <ul class="misc-list">
+    {% assign items = site.misc | sort: "date" | reverse %}
     {% for item in items %}
-      <li>
-        <a href="{{ item.url }}">{{ item.title | default: item.basename }}</a>
+      <li class="misc-item">
+        <a class="misc-link" href="{{ item.url }}">
+          <span class="misc-title">{{ item.title | default: item.basename }}</span>
+          <span class="misc-date">{{ item.date | date: "%Y-%m-%d" }}</span>
+        </a>
       </li>
     {% endfor %}
   </ul>

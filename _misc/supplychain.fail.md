@@ -1,5 +1,6 @@
 ---
 title: supplychain.fail
+date: 2026-05-26
 ---
 
 This is a misc page.

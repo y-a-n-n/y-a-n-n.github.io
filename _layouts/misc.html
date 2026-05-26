@@ -4,8 +4,14 @@ layout: default
 
 <main class="page">
   <h1>{{ page.title }}</h1>
+
   {% if page.date %}
-    <p>{{ page.date | date: "%Y-%m-%d" }}</p>
+    <p class="misc-meta">{{ page.date | date: "%Y-%m-%d" }}</p>
   {% endif %}
-  {{ content }}
+
+  <div class="misc-content">
+    {{ content }}
+  </div>
+
+  <p class="misc-footnote">AI Disclaimer: while I leverage AI to write software these days, I never use it for prose. All mistakes my own.</p>
 </main>

@@ -1,0 +1,16 @@
+---
+layout: default
+title: Misc
+---
+
+<main class="page">
+  <h1>Misc</h1>
+  <ul>
+    {% assign items = site.misc | sort: "title" %}
+    {% for item in items %}
+      <li>
+        <a href="{{ item.url }}">{{ item.title | default: item.basename }}</a>
+      </li>
+    {% endfor %}
+  </ul>
+</main>

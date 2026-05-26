@@ -1,0 +1,13 @@
+title: yann.software
+
+collections:
+  misc:
+    output: true
+    permalink: /:collection/:path/
+
+defaults:
+  - scope:
+      path: ""
+      type: "misc"
+    values:
+      layout: misc

@@ -45,6 +45,6 @@ because this is a silly side project after all and I went to build LEGO with my 
 
 ## Links
 
-Site: [supplychain.fail](supplychain.fail)
+Site: [supplychain.fail](https://supplychain.fail/)
 
 Code: [Repository](https://github.com/y-a-n-n/supplychain.fail)

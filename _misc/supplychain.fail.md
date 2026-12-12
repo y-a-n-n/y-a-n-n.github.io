@@ -8,7 +8,7 @@ given what seemed like a flood of compromises lately.
 
 It looked [exactly how I expected](https://supplychain.fail/):
 
-<img src="{% link assets/images/misc-supplychain.fail1.png %}" alt="supplychain.fail" width="800">
+<img src="{% link assets/images/misc-supplychain.fail1.png %}" alt="supplychain.fail">
 
 ## Building
 
